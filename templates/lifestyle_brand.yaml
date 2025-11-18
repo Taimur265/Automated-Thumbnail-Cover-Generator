@@ -1,0 +1,26 @@
+name: Lifestyle & Vlog
+colors:
+  primary: "#FF9FF3"
+  secondary: "#F368E0"
+  accent: "#00D2D3"
+  text_primary: "#FFFFFF"
+  text_secondary: "#DFE6E9"
+  background: "#2D3436"
+fonts:
+  title: "Poppins-Bold.ttf"
+  subtitle: "Poppins-Light.ttf"
+logo_path: null
+logo_position: bottom_right
+logo_scale: 0.08
+overlay_opacity: 0.3
+text_styles:
+  title:
+    font_size_ratio: 0.08
+    font_weight: bold
+    stroke_width: 2
+    stroke_color: "#000000"
+  subtitle:
+    font_size_ratio: 0.04
+    font_weight: light
+    stroke_width: 1
+    stroke_color: "#000000"

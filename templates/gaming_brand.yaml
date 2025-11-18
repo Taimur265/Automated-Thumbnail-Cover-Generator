@@ -1,0 +1,26 @@
+name: Gaming Brand
+colors:
+  primary: "#FF6B6B"
+  secondary: "#4ECDC4"
+  accent: "#FFE66D"
+  text_primary: "#FFFFFF"
+  text_secondary: "#F7F7F7"
+  background: "#2C3E50"
+fonts:
+  title: "Impact.ttf"
+  subtitle: "Arial.ttf"
+logo_path: null
+logo_position: bottom_right
+logo_scale: 0.12
+overlay_opacity: 0.4
+text_styles:
+  title:
+    font_size_ratio: 0.09
+    font_weight: bold
+    stroke_width: 4
+    stroke_color: "#000000"
+  subtitle:
+    font_size_ratio: 0.04
+    font_weight: regular
+    stroke_width: 2
+    stroke_color: "#000000"
